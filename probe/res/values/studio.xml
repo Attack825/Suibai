@@ -1,0 +1,8 @@
+<resources>
+    <color name="studio_ink">#151619</color>
+    <style name="StudioTheme" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/studio_ink</item>
+        <item name="android:colorAccent">#D1FA69</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+</resources>

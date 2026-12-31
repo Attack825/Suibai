@@ -1,0 +1,9 @@
+/bin/
+/jni/
+/lib/
+/sherpa-onnx-*/
+/app.jar
+/classes.dex
+/check.wav
+/model.tar.bz2
+/resources.zip

@@ -1,0 +1,3 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="dev.suibai.testvoice"><uses-sdk android:minSdkVersion="29" android:targetSdkVersion="35"/><instrumentation android:name="dev.suibai.probe.P0Test" android:targetPackage="dev.suibai.probe"/><application/></manifest>
+
+

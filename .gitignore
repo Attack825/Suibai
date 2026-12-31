@@ -1,0 +1,15 @@
+.gradle/
+.kotlin/
+.idea/
+.emu/
+.taste-skill/
+build/
+local.properties
+*.jks
+*.keystore
+*.apk
+*.idsig
+.env*
+/artifacts/
+/screenshots/*
+!/screenshots/index.html
